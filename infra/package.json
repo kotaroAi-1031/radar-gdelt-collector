@@ -10,12 +10,12 @@
     "typecheck": "tsrs --noEmit --checkerAssignment go"
   },
   "dependencies": {
-    "@effect/platform-bun": "^4.1.5",
+    "@effect/platform-bun": "^4.1.6",
     "alchemy": "2.0.0-beta.87",
-    "effect": "^4.1.5"
+    "effect": "^4.1.6"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "tsrs": "0.20.1-ts7.1.0-beta"
   }
 }
